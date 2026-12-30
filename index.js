@@ -13,6 +13,7 @@ app.use('/api/estadoalumno', require('./src/routes/estadoAlumno.route.js'));
 app.use('/api/alumno', require('./src/routes/alumno.route.js'));
 
 
+
 //setting 
 app.set("port", process.env.PORT || 3000);
 // Sincronizar Base de Datos y arrancar el servidor
