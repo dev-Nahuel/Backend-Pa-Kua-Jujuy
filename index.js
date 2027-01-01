@@ -11,6 +11,7 @@ app.use('/api/sector', require('./src/routes/sector.route.js'));
 app.use('/api/maestro', require('./src/routes/maestro.route.js'));
 app.use('/api/estadoalumno', require('./src/routes/estadoAlumno.route.js'));
 app.use('/api/alumno', require('./src/routes/alumno.route.js'));
+app.use('/api/tutor', require('./src/routes/tutor.route.js'));
 
 
 

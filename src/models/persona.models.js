@@ -12,7 +12,10 @@ const Persona = /*sequelize.define('Persona',*/{
     celular: {type: DataTypes.STRING, allowNull: true},
     direccion:{type: DataTypes.STRING, allowNull:false},
     fechanacimiento:{type:DataTypes.DATE, allowNull: false},
-    estado: {type: DataTypes.BOOLEAN, allowNull:true}
+    estado: {type: DataTypes.BOOLEAN, allowNull:true},
+    pais: {type: DataTypes.STRING},
+    provincia: {type: DataTypes.STRING},
+    localidad: {type: DataTypes.STRING}
 }//,
 //{ 
 //    tableName: 'personas',

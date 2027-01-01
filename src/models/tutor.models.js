@@ -1,14 +1,14 @@
 const { DataTypes } = require("sequelize");
 const sequelize = require("../../config/database");
+const Persona = require("./persona.models");
 
-const Tutor = sequelize.define('Alumno',{
-    parentesto:{type: DataTypes.STRING, allowNull: true}
+const Tutor = sequelize.define('Tutor',{
+    ...Persona,
+    parentesco:{type: DataTypes.STRING, allowNull: true}
 },
 {
-    tableName: 'alumno',
+    tableName: 'tutor',
     timestamps: true
 })
-Tutor.belongsTo(Persona, {as: 'responsable'});  
-
 module.exports = Tutor;
 

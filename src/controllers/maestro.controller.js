@@ -32,6 +32,16 @@ maestroCtrl.getMaestro = async (req, res) => {
 
 //Editar un maestro
 
+maestroCtrl.editMaestro = async (req, res) => {
+  try {
+    await Maestro.update(req.body, {
+      where: { id: req.body.id },
+    });
+    res.json({ status: "1", msg: "Maestro updated" });
+  } catch (error) {
+    res.status(400).json({ status: "0", msg: "Error procesando la operacion" });
+  }
+};
 
 // Eliminar un maestro
 maestroCtrl.deleteMaestro = async (req, res) => {
